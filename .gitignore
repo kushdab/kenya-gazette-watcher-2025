@@ -1,0 +1,4 @@
+downloads/
+data/seen_gazettes.txt
+*.log
+.DS_Store
